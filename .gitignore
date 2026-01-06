@@ -1,0 +1,4 @@
+build/
+debug_out/
+models/*.engine
+models/*.json
